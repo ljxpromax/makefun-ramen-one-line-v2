@@ -1,3 +1,5 @@
+"""Write the one-line ramen entry.txt to the output directory."""
+
 import os
 import shutil
 from pathlib import Path
